@@ -34,13 +34,13 @@ packaging = "26.4"
 anyio = "4.16.0"
 
 [tool.poetry.group.dev.dependencies]
-prospector = { version = "1.20.0", extras = ["with_bandit", "with_mypy", "with_pyroma", "with_ruff"] }
+prospector = { version = "1.20.1", extras = ["with_bandit", "with_mypy", "with_pyroma", "with_ruff"] }
 types-PyYAML = "6.0.12.20261122"
 types-requests = "2.33.0.20261030"
 prospector-profile-duplicated = "1.12.0"
 prospector-profile-utils = "1.27.0"
-ruff = "0.17.2"
-pylint = "4.1.3"
+ruff = "0.17.6"
+pylint = "4.1.4"
 
 [tool.poetry-dynamic-versioning]
 enable = true
