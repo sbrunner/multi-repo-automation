@@ -21,13 +21,13 @@ version = "0.0.0"
 
 [tool.poetry.dependencies]
 python = ">=3.11,<4.0"
-PyYAML = "6.0.4"
+PyYAML = "6.0.5"
 requests = "2.34.2"
 "ruamel.yaml" = "0.19.1"
 identify = "2.6.20"
 tomlkit = "0.15.3"
 json5 = "0.17.3"
-configupdater = "4.1.1"
+configupdater = "4.2"
 security_md = "1.1.0"
 typing-extensions = "4.16.0"
 packaging = "26.4"
@@ -35,7 +35,7 @@ anyio = "4.16.0"
 
 [tool.poetry.group.dev.dependencies]
 prospector = { version = "1.20.1", extras = ["with_bandit", "with_mypy", "with_pyroma", "with_ruff"] }
-types-PyYAML = "6.0.12.20261122"
+types-PyYAML = "6.0.12.20261223"
 types-requests = "2.33.0.20261030"
 prospector-profile-duplicated = "1.12.0"
 prospector-profile-utils = "1.27.0"
@@ -92,5 +92,5 @@ repository = "https://github.com/sbrunner/multi-repo-automation"
 mra-yaml = "multi_repo_automation.commented_yaml:main"
 
 [build-system]
-requires = ["poetry-core==2.5.0", "poetry-dynamic-versioning[plugin]==1.10.1"]
+requires = ["poetry-core==2.5.0", "poetry-dynamic-versioning[plugin]==1.10.2"]
 build-backend = "poetry.core.masonry.api"
