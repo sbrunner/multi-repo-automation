@@ -1,4 +1,4 @@
-# Copyright (c) 2023-2026, Stéphane Brunner
+# Copyright (c) 2023-2027, Stéphane Brunner
 """Tools to automated changes on multiple repositories."""
 
 import argparse
